@@ -1,5 +1,7 @@
 ### Christopher Wright
 
+![NOSaic — a salvaged silicon network OS](img/nosaic-banner.jpg)
+
 I build network operating systems for switches and routers their vendors have declared
 end-of-life. The hardware still forwards at line rate; it just has nowhere to go once the
 last software update ships.
@@ -7,8 +9,11 @@ last software update ships.
 **NOSaic** is the current one — a from-scratch rebuild in Go and C, Apache-2.0. Four boards
 forward packets in hardware today: two Aristas and an Edgecore from their own flash, a Cisco
 Nexus netboots it. OSPF and IS-IS routing, VLANs, LACP, MLAG, a virtual gateway, and
-`nosaic verify` to check the chip against Linux — across three Broadcom generations plus
-Intel/Fulcrum silicon. Nothing's called production until it's proven there.
+`nosaic verify` to check the chip against Linux — across three Broadcom generations. A fifth
+board, an Arista 7150S-52 on Intel/Fulcrum FM6000, is in its own bring-up: cold boot, routing
+and VLANs in silicon from a datapath written register-by-register, since that chip has no SDK
+of any kind to build against, licensed or otherwise. Nothing's called production until it's
+proven there.
 
 **EdgeNOS** came first and still runs its own boards — five switches, Broadcom
 Trident+/Trident2/Trident2+ and Intel/Fulcrum FM6000, PowerPC/ARM/x86_64. NOSaic doesn't
