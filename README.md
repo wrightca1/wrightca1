@@ -46,6 +46,7 @@ didn't work.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Christopher_Wright-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/christopher-wright-498b3859)
 [![X](https://img.shields.io/badge/X-@salvagedsilicon-000000?logo=x&logoColor=white)](https://x.com/salvagedsilicon)
+[![Discord](https://img.shields.io/badge/Discord-NOSaic-5865F2?logo=discord&logoColor=white)](https://discord.gg/wS3AAHcaaB)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/Wrightca1)
 
 Every platform I add starts with buying the switch. They're cheap on eBay; the optics,
